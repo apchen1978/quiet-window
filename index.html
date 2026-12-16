@@ -81,8 +81,9 @@
   .curtain.left { left: 6%; transform-origin: left center; }
   .curtain.right { right: 6%; transform-origin: right center; }
   .gap-hint {
-    position: absolute; bottom: 0; left: 50%; transform: translateX(-50%);
-    font-size: 9px; letter-spacing: .1em; text-transform: uppercase; color: var(--rust);
+    margin-top: 10px; padding: 4px 11px; border-radius: 999px;
+    border: 1px solid rgba(180, 90, 58, .32); background: rgba(180, 90, 58, .06);
+    font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--rust);
     white-space: nowrap;
   }
 
@@ -96,7 +97,7 @@
   .ctrl .cost { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
   .cost.material { color: var(--rust); }
   .cost.geometry { color: var(--forest); }
-  .ctrl input[type=range] { width: 100%; margin-top: 8px; accent-color: var(--amber); }
+  .ctrl input[type=range] { width: 100%; margin-top: 3px; height: 30px; accent-color: var(--amber); }
 
   /* ---- potential readout ---- */
   .spec { padding: 22px 26px 24px; }
@@ -153,8 +154,8 @@
           <div class="window"><div class="glow"></div></div>
           <div class="curtain left" id="curtainL"></div>
           <div class="curtain right" id="curtainR"></div>
-          <div class="gap-hint" id="gapHint"></div>
         </div>
+        <div class="gap-hint" id="gapHint"></div>
       </div>
       <div class="controls">
         <div class="ctrl">
